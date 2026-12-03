@@ -1,30 +1,30 @@
 {
-  "bytes": 2167981,
+  "bytes": 2197498,
   "outputs": {
     "proxy.list": {
       "bytes": 12558,
       "sha256": "db0bba57143cca89f9e983fb02b0bb105e30b63300dc1d08429210e4c50bf184"
     },
     "reject.list": {
-      "bytes": 1769357,
-      "sha256": "185047f2010421eb2ef3310f83ddd234e414dae100f82042ea9552d26aa252ea"
+      "bytes": 1793757,
+      "sha256": "28e0a14a43ba21d2e24ccd9e8af334c58118d2da154a164577cc1fafa697f72b"
     }
   },
   "policies": {
     "DIRECT": 1,
     "PROXY": 391,
-    "REJECT": 54490
+    "REJECT": 55221
   },
-  "rule_count": 54882,
+  "rule_count": 55613,
   "rule_types": {
     "DOMAIN-KEYWORD": 2,
-    "DOMAIN-SUFFIX": 54733,
+    "DOMAIN-SUFFIX": 55464,
     "FINAL": 1,
     "GEOIP": 1,
     "IP-CIDR": 145
   },
   "schema_version": 2,
-  "sha256": "73b3a653845ddbe24ab2619e1b54e442774e8e0cb5ec84ea92aa67eba8e7786d",
+  "sha256": "591570abfe782a98d0d3ba50f44e4b7a07cd643dd4317477cd3a2295e3e8a913",
   "source": "https://raw.githubusercontent.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/release/sr_cnip_ad.conf",
   "validation": "passed"
 }
